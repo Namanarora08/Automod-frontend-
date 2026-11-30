@@ -509,6 +509,8 @@ const Tier1Dashboard = () => {
     maxWidth: '118px',
   };
 
+  useLiveRefresh(fetchDashboardData);
+
   if (error) {
     return (
       <div
@@ -645,7 +647,6 @@ const Tier1Dashboard = () => {
     minWidth: "200px",
   };
 
-  useLiveRefresh(fetchDashboardData);
 
   return (
     <CrmSkeleton name="tier1-dashboard" loading={loading} layout="tier1-dashboard">

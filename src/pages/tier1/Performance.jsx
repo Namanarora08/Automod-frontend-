@@ -214,6 +214,8 @@ export default function Performance() {
       .replace(/^./, str => str.toUpperCase());
   };
 
+  useLiveRefresh(fetchPerformanceData);
+
   if (error) {
     return (
       <div className="performance-container">
@@ -227,7 +229,6 @@ export default function Performance() {
     );
   }
 
-  useLiveRefresh(fetchPerformanceData);
 
   return (
     <CrmSkeleton name="tier1-performance" loading={loading} layout="tier1-performance">

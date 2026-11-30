@@ -458,6 +458,8 @@ const Tier2Dashboard = () => {
 
   // comparisonData is now fetched from real API data (stored in state)
 
+  useLiveRefresh(fetchDashboardData);
+
   if (error) {
     return (
       <div
@@ -593,7 +595,6 @@ const Tier2Dashboard = () => {
     minWidth: "200px",
   };
 
-  useLiveRefresh(fetchDashboardData);
 
   return (
     <CrmSkeleton name="tier2-dashboard" loading={loading} layout="tier2-dashboard">

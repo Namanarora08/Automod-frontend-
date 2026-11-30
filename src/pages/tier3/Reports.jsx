@@ -133,6 +133,8 @@ const Tier3Reports = () => {
     }
   };
 
+  useLiveRefresh(fetchReportsData);
+
   if (error) {
     return (
       <div style={{
@@ -164,7 +166,6 @@ const Tier3Reports = () => {
     );
   }
 
-  useLiveRefresh(fetchReportsData);
 
   return (
     <CrmSkeleton name="tier3-reports" loading={loading} layout="tier3-reports">
